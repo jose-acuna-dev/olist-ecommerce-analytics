@@ -1,0 +1,46 @@
+# =============================================================================
+# Olist E-Commerce Analytics — .gitignore
+# =============================================================================
+
+# --- Raw Data (large CSVs — never commit) ------------------------------------
+/raw_data/*
+!/raw_data/.gitkeep
+
+# --- Environment Variables ---------------------------------------------------
+.env
+.env.*
+
+# --- Python Virtual Environment ----------------------------------------------
+venv/
+.venv/
+env/
+
+# --- Python Cache & Bytecode -------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# --- Jupyter Notebooks (checkpoints) -----------------------------------------
+.ipynb_checkpoints/
+
+# --- SQLite Database (generated artifact — reproducible from scripts) --------
+*.db
+*.sqlite
+*.sqlite3
+
+# --- OS & Editor Junk --------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Distribution / Packaging ------------------------------------------------
+dist/
+build/
+*.egg-info/
+
+# --- Logs & Temp Files -------------------------------------------------------
+*.log
+*.tmp
